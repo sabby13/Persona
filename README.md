@@ -1,7 +1,4 @@
 <img width="1920" height="1080" alt="NLP_Project  (2)" src="https://github.com/user-attachments/assets/972f06bf-bfc2-41a9-a030-7be45292b1a6" />
-# PERSONA
-
-### Personalized Linguistic and Emotion Profiling from Conversational Text
 
 **PERSONA** is an NLP-based WhatsApp conversation analysis project designed to extract communication patterns, emotional trends, and conversational dynamics from exported chat data.
 
