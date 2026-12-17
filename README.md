@@ -221,26 +221,6 @@ The notebook is designed primarily for **Google Colab**, allowing the required d
 
 ---
 
-# Privacy
-
-WhatsApp conversations can contain highly sensitive personal information.
-
-**Do not upload your personal WhatsApp export to this GitHub repository.**
-
-The `.txt` conversation should only be uploaded temporarily to your own Google Colab runtime when running the analysis.
-
-If you fork or modify this repository, make sure personal conversation datasets are excluded from commits.
-
-For demonstrations, use anonymized or synthetic conversations such as:
-
-```text
-Person_A: Hey, are you coming today?
-Person_B: yeah I'll be there around 8
-```
-
-instead of publishing real private conversations.
-
----
 
 # Example Workflow
 
@@ -316,6 +296,25 @@ PERSONA can be extended with:
 - automated conversational profiles
 
 The project can ultimately serve as a personalization layer for conversational AI systems by allowing them to better understand communication styles from historical conversational data.
+---
+# Privacy
+
+WhatsApp conversations can contain highly sensitive personal information.
+
+**Do not upload your personal WhatsApp export to this GitHub repository.**
+
+The `.txt` conversation should only be uploaded temporarily to your own Google Colab runtime when running the analysis.
+
+If you fork or modify this repository, make sure personal conversation datasets are excluded from commits.
+
+For demonstrations, use anonymized or synthetic conversations such as:
+
+```text
+Person_A: Hey, are you coming today?
+Person_B: yeah I'll be there around 8
+```
+
+instead of publishing real private conversations.
 
 ---
 
@@ -325,4 +324,3 @@ This project is intended for educational and research purposes.
 
 Users are responsible for ensuring that any conversational data they process is used with appropriate consent and in accordance with applicable privacy requirements.
 
-**Never publish private chat exports or personally identifiable conversational data in a public repository.**
