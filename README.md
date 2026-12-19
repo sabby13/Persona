@@ -1,96 +1,14 @@
 <img width="1920" height="1080" alt="NLP_Project  (2)" src="https://github.com/user-attachments/assets/972f06bf-bfc2-41a9-a030-7be45292b1a6" />
-
 **PERSONA** is an NLP-based WhatsApp conversation analysis project designed to extract communication patterns, emotional trends, and conversational dynamics from exported chat data.
+
 The project is provided as a **Google Colab-ready Jupyter Notebook**, so you don't need to set up a local Python environment.
+
 ---
-# How to RUN it 
+
+## How to RUN it
 <img width="1272" height="1228" alt="persona_flowchart" src="https://github.com/user-attachments/assets/c2c6fa85-0501-423d-bc94-5084fde9a3f2" />
 
-# NLP Pipeline
-
-## 1. Conversation Processing
-
-Raw WhatsApp exports are parsed and transformed into structured conversational data.
-
-Information such as the following can be extracted:
-
-```text
-Datetime
-Sender
-Message
-Date
-Hour
-Word Count
-```
-
-System messages and unusable entries are cleaned before analysis.
-
----
-
-## 2. Conversation Segmentation
-
-Individual messages alone do not always represent a meaningful interaction.
-
-PERSONA therefore groups messages into conversational sessions based on temporal gaps between messages.
-
-This makes it possible to study conversations as interactions rather than simply treating the chat as one continuous block of text.
-
----
-
-## 3. Emotion Detection
-
-PERSONA performs multilingual emotion analysis using:
-
-```text
-MilaNLProc/xlm-emo-t
-```
-
-The transformer-based model allows the notebook to work with conversational text containing combinations of:
-
-- English
-- Hindi
-- Hinglish
-- Emojis
-
-Messages can be classified across emotional categories such as:
-
-```text
-Joy
-Sadness
-Anger
-Fear
-```
-
-Instead of relying only on the highest-scoring emotion, emotion probabilities can also be retained for deeper analysis and detection of mixed emotional signals.
-
----
-
-## 4. Persona & Communication Analysis
-
-Once the conversation has been structured, PERSONA aggregates message-level information to study how participants communicate.
-
-This can reveal patterns involving:
-
-- message frequency
-- message length
-- vocabulary
-- emoji usage
-- activity periods
-- conversation initiation
-- response behaviour
-- emotional expression
-
-The goal is to construct a **data-driven communication profile**, rather than make psychological or clinical personality claims.
-
----
-
-## 5. Emotion Dynamics
-
-Emotions are also analyzed across time and conversational sessions.
-
-This allows PERSONA to examine how emotional expression changes throughout a conversation instead of reducing an entire chat history to a single sentiment score.
-
----
+<img width="1920" height="1080" alt="NLP_Project  (3)" src="https://github.com/user-attachments/assets/d181f8bc-2fa8-4d8a-8032-e9e2e4f2055f" />
 
 
 ---
@@ -99,14 +17,9 @@ This allows PERSONA to examine how emotional expression changes throughout a con
 Python, Pandas, NumPy, Matplotlib, NLTK / spaCy, Hugging Face Transformers, PyTorch, Scikit-learn
 
 
-
-
-
 ---
 
 ## Disclaimer
-
 This project is intended for educational and research purposes.
-
 Users are responsible for ensuring that any conversational data they process is used with appropriate consent and in accordance with applicable privacy requirements.
 
