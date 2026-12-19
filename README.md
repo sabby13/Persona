@@ -8,87 +8,7 @@ Export your WhatsApp conversation, upload it to the notebook, and run the analys
 
 ---
 
-## What PERSONA Does
-
-PERSONA converts a raw WhatsApp `.txt` export into structured conversational data and analyzes different aspects of the conversation.
-
-The pipeline includes:
-
-**WhatsApp Chat → Parsing & Cleaning → Conversation Analysis → Emotion Detection → Communication Profiling → Emotion Dynamics → Visualizations**
-
-The analysis can include:
-
-- Message frequency and participant activity
-- Conversation and session segmentation
-- Message length and word statistics
-- Activity across hours and dates
-- Response and conversation patterns
-- Emoji and linguistic usage
-- Emotion classification
-- Emotion probabilities
-- Mixed-emotion detection
-- Participant-level emotion profiles
-- Emotional changes across conversations
-- Communication-style characteristics
-
----
-
-# Run PERSONA in Google Colab
-
-You do **not** need to clone the repository or install Python locally.
-
-### 1. Download the Notebook
-
-Download:
-
-```text
-PERSONA.ipynb
-```
-
-from this repository.
-
-### 2. Open Google Colab
-
-Go to **Google Colab** and select:
-
-```text
-File → Upload notebook
-```
-
-Upload `PERSONA.ipynb`.
-
-### 3. Export Your WhatsApp Chat
-
-On WhatsApp, open the conversation you want to analyze and export it **without media**.
-
-The resulting file should look similar to:
-
-```text
-12/08/2026, 10:42 pm - Alex: where are you?
-12/08/2026, 10:43 pm - Sam: almost there 😭
-12/08/2026, 10:43 pm - Alex: you said that 20 mins ago
-12/08/2026, 10:44 pm - Sam: 😭😭😭
-```
-
-PERSONA processes the exported `.txt` file — images, videos, voice notes, and other media are not required.
-
-### 4. Upload the Chat
-
-Run the notebook cells.
-
-When prompted, upload your exported WhatsApp `.txt` file.
-
-### 5. Run the Analysis
-
-Use:
-
-```text
-Runtime → Run all
-```
-
-PERSONA will process the conversation and generate the analysis and visualizations.
-
----
+<img width="1272" height="1228" alt="persona_flowchart" src="https://github.com/user-attachments/assets/c2c6fa85-0501-423d-bc94-5084fde9a3f2" />
 
 # NLP Pipeline
 
@@ -250,34 +170,8 @@ Visualizations & Results
 
 ---
 
-# Repository Structure
 
-```text
-PERSONA/
-│
-├── PERSONA.ipynb
-│   └── Main Google Colab notebook
-│
-├── sample_chat.txt
-│   └── Synthetic/anonymized sample conversation
-│
-└── README.md
-    └── Project documentation
-```
 
----
-
-# Intended Use
-
-PERSONA is intended for:
-
-- NLP experimentation
-- conversational-data analysis
-- communication-pattern research
-- educational projects
-- personal analysis of conversations where the user has appropriate permission to process the data
-
-The generated results should **not** be treated as psychological diagnoses or definitive assessments of an individual.
 
 
 ---
