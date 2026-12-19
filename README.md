@@ -1,7 +1,6 @@
 <img width="1920" height="1080" alt="NLP_Project  (2)" src="https://github.com/user-attachments/assets/972f06bf-bfc2-41a9-a030-7be45292b1a6" />
 
 **PERSONA** is an NLP-based WhatsApp conversation analysis project designed to extract communication patterns, emotional trends, and conversational dynamics from exported chat data.
-
 The project is provided as a **Google Colab-ready Jupyter Notebook**, so you don't need to set up a local Python environment.
 ---
 # How to RUN it 
@@ -93,51 +92,11 @@ This allows PERSONA to examine how emotional expression changes throughout a con
 
 ---
 
-# Why PERSONA?
-
-Most chat-analysis systems focus on basic statistics or assign a simple positive/negative sentiment score.
-
-Real conversations are more complicated.
-
-People switch languages, use emojis as emotional signals, send multiple messages together, reply at different speeds, and express different emotions throughout an interaction.
-
-PERSONA combines:
-
-```text
-Linguistic Behaviour
-        +
-Conversational Structure
-        +
-Emotion Detection
-        +
-Temporal Patterns
-        ↓
-Communication Profile
-```
-
-The objective is to provide a richer quantitative representation of how people communicate through text.
 
 ---
 
 # Technology
-
-PERSONA is built using Python and NLP/data-analysis libraries including tools from the following ecosystem:
-
-```text
-Python
-Pandas
-NumPy
-Matplotlib
-NLTK / spaCy
-Hugging Face Transformers
-PyTorch
-Scikit-learn
-```
-
-The notebook is designed primarily for **Google Colab**, allowing the required dependencies to be installed directly within the notebook.
-
----
-
+Python, Pandas, NumPy, Matplotlib, NLTK / spaCy, Hugging Face Transformers, PyTorch, Scikit-learn
 
 
 
